@@ -14,15 +14,6 @@ const nextConfig: NextConfig = {
   images: {
     formats: ["image/avif", "image/webp"],
   },
-  redirects() {
-    return [
-      {
-        source: "/resume",
-        destination: "/Vikaas_Venkatesh_Resume.pdf",
-        permanent: false,
-      },
-    ];
-  },
 };
 
 export default nextConfig;

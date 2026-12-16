@@ -7,7 +7,6 @@ Personal site. Next.js (App Router) + TypeScript + Tailwind CSS, deployed on Ver
 - Projects: `content/projects.ts`
 - Experience: `content/experience.ts`
 - Name, links, about copy, greetings: `content/site.ts`
-- Resume: drop `Vikaas_Venkatesh_Resume.pdf` into `public/` (`/resume` redirects to it)
 
 ## Images
 

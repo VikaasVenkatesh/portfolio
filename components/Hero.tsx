@@ -3,7 +3,6 @@ import Greeting from "./Greeting";
 import { PalmCorner } from "./Fronds";
 import {
   DownArrowIcon,
-  DownloadIcon,
   GitHubIcon,
   LinkedInIcon,
   MailIcon,
@@ -61,11 +60,6 @@ export default function Hero() {
           <li>
             <a href="#projects" className={`${btn} bg-mango text-ink`}>
               View projects <DownArrowIcon />
-            </a>
-          </li>
-          <li>
-            <a href={site.resume} download className={`${btn} bg-sand text-ink`}>
-              <DownloadIcon /> Download resume
             </a>
           </li>
           <li>

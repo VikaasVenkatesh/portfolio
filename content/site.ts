@@ -12,7 +12,6 @@ export const site = {
   ],
   description:
     "Vikaas (Vik) Venkatesh: AI engineer at Merck and founder of Spearflow. I build AI agents that people actually use.",
-  resume: "/Vikaas_Venkatesh_Resume.pdf",
   email: "vikaasvenkatesh@gmail.com",
   github: "https://github.com/VikaasVenkatesh",
   linkedin: "https://www.linkedin.com/in/vikaas-venkatesh",
