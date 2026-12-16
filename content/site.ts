@@ -19,8 +19,7 @@ export const site = {
   about: [
     "I'm a CS + Finance grad from the University of Maryland who likes building things that real people use and pay for.",
     "I sit with users to see how they actually work, ship a first version fast, and then make it reliable.",
-    // TODO(Vik): replace the bracketed placeholder with your interests.
-    "Outside of work I'm into [your interests here].",
+    "Outside of work I'm into traveling, playing soccer, and Latin and Afro music.",
     "I speak English, Spanish, Portuguese, Tamil, and Telugu.",
   ],
 };

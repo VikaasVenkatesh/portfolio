@@ -27,6 +27,8 @@ export const metadata: Metadata = {
   title,
   description: site.description,
   alternates: { canonical: "/" },
+  // Unlisted: anyone with the link can open it, but search engines won't list it.
+  robots: { index: false, follow: false, googleBot: { index: false, follow: false } },
   authors: [{ name: site.name, url: siteUrl }],
   openGraph: {
     type: "website",

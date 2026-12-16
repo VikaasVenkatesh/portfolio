@@ -18,3 +18,7 @@ Personal site. Next.js (App Router) + TypeScript + Tailwind CSS, deployed on Ver
 npm install
 npm run dev
 ```
+
+## Visibility
+
+Unlisted: anyone with the link can open it, but `noindex` (meta tag and `X-Robots-Tag` header) keeps it out of search results.
