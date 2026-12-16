@@ -25,7 +25,7 @@ function Card({ p, i, featured }: { p: Project; i: number; featured?: boolean })
           alt={p.image.alt}
           fill
           sizes={featured ? "(min-width: 1024px) 620px, 100vw" : "(min-width: 768px) 560px, 100vw"}
-          className="object-cover object-top transition-transform duration-500 group-hover:scale-[1.02]"
+          className="object-cover object-left-top transition-transform duration-500 group-hover:scale-[1.02]"
           priority={featured}
         />
       </div>

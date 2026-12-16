@@ -34,12 +34,12 @@ export default function Greeting({ words }: { words: string[] }) {
         setPaused(true);
         setI((n) => (n + 1) % words.length);
       }}
-      className="inline-grid cursor-pointer rounded-md text-left text-mango underline decoration-mango/40 decoration-2 underline-offset-[6px] hover:decoration-mango"
+      className="inline-grid cursor-pointer place-items-center rounded-full border-2 border-mango/60 px-4 py-0.5 text-mango transition-colors hover:border-mango hover:bg-mango/10"
       aria-label={`Greeting: ${word}. Press to say hello in another language.`}
     >
       {/* Invisible longest word reserves the width so nothing shifts. */}
       <span aria-hidden="true" className="invisible col-start-1 row-start-1">
-        Namaskaram
+        Namaskaram!
       </span>
       <span
         key={word}
@@ -47,7 +47,7 @@ export default function Greeting({ words }: { words: string[] }) {
         aria-hidden="true"
         className="greet-in col-start-1 row-start-1"
       >
-        {word}
+        {word}!
       </span>
     </button>
   );

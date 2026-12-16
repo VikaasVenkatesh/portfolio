@@ -41,7 +41,7 @@ export default function Hero() {
       <div className="relative mx-auto max-w-6xl px-4 pt-20 pb-10 sm:px-6 sm:pt-28 sm:pb-14">
         <p className="font-display text-xl font-bold sm:text-2xl">
           <Greeting words={site.greetings} />
-          <span>! I&apos;m</span>
+          <span> I&apos;m</span>
         </p>
         <h1
           id="hero-name"
@@ -89,11 +89,17 @@ export default function Hero() {
       {/* Sun setting over the water. */}
       <div aria-hidden="true" className="relative h-28 sm:h-36">
         <div
+          className="absolute bottom-0 left-[70%] size-[28rem] -translate-x-1/2 translate-y-1/2 rounded-full sm:left-[78%] sm:size-[40rem]"
+          style={{
+            background:
+              "radial-gradient(circle, rgb(242 120 75 / 0.5) 0%, rgb(242 120 75 / 0.18) 40%, transparent 68%)",
+          }}
+        />
+        <div
           className="absolute bottom-0 left-[70%] size-40 -translate-x-1/2 translate-y-1/2 rounded-full sm:left-[78%] sm:size-64"
           style={{
             background:
               "radial-gradient(circle at 50% 50%, #ffd27a 0%, #f6b03c 38%, #f2784b 64%, #e0457b 100%)",
-            boxShadow: "0 0 120px 40px rgb(242 120 75 / 0.45)",
           }}
         />
       </div>
