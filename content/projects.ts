@@ -34,6 +34,23 @@ export const projects: Project[] = [
     },
   },
   {
+    slug: "assaybench",
+    title: "AssayBench",
+    pitch:
+      "A Gymnasium-style environment that tests whether LLM agents can do multi-step drug-discovery data analysis without fooling themselves.",
+    bullets: [
+      "Agents query a cached ChEMBL snapshot with tools, and the traps are real: mixed units, censored measurements, paginated results inside a 30-step budget, and dead-end questions the data cannot answer.",
+      "33 tasks across five families, with every ground-truth answer derived by a reference solver and checked in CI, and a scorer that recomputes every metric from JSONL traces.",
+      "On claude-haiku-5-5, a ReAct agent with tools solves 84.8% of tasks against 15.2% with no tools, which matches an always-refuse baseline.",
+    ],
+    stack: ["Python", "Gymnasium", "ChEMBL", "RDKit", "Claude"],
+    github: "https://github.com/VikaasVenkatesh/assaybench",
+    image: {
+      src: "/projects/assaybench.png",
+      alt: "AssayBench title tile showing a tool-call trace and success rates of 15.2% without tools and 84.8% with tools",
+    },
+  },
+  {
     slug: "agent-deck",
     title: "Agent Deck",
     pitch:
