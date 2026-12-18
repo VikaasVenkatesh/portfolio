@@ -79,6 +79,26 @@ const tiles = {
       ${[["Home ML", "+150", "-140", "2.4%"], ["Away ML", "+132", "-155", "1.8%"], ["Over 47.5", "-105", "+112", "1.1%"]].map((r) => `<div style="display:grid;grid-template-columns:2fr 1fr 1fr 1fr;font-size:26px;font-weight:700;padding:14px 0;border-bottom:2px solid #10302c11"><span>${r[0]}</span><span class="m">${r[1]}</span><span class="m">${r[2]}</span><span style="color:#a4401a">${r[3]}</span></div>`).join("")}
       <div style="font-size:16px;color:#3d5752;margin-top:10px">Illustrative odds</div>
     </div>`, 1280, 800),
+  assaybench: shell(`
+    <div style="padding:70px 80px">
+      <div class="d" style="font-size:96px;line-height:1">AssayBench</div>
+      <div style="font-size:30px;margin-top:16px;opacity:.9">An environment that tests LLM agents on messy drug-discovery data.</div>
+    </div>
+    <div style="position:absolute;left:80px;right:80px;bottom:70px;display:flex;gap:28px">
+      <div class="m" style="flex:1.2;background:#00000040;border:2px solid ${C.sand}30;border-radius:28px;padding:28px 32px;font-size:21px;line-height:1.7">
+        <div style="opacity:.7">step 1: query_table</div>
+        <div style="opacity:.7">step 2: summarize_column</div>
+        <div style="color:${C.mango}">step 3: units: nM, uM, mM</div>
+        <div style="opacity:.7">step 4: convert, then aggregate</div>
+        <div style="color:${C.papaya}">answer: value, units, support</div>
+      </div>
+      <div style="flex:1;background:${C.sand};color:${C.ink};border-radius:28px;padding:28px 34px;box-shadow:0 30px 60px -30px #000">
+        <div style="font-weight:700;font-size:20px;color:#3d5752">SUCCESS RATE, 33 TASKS</div>
+        <div style="display:flex;align-items:baseline;gap:14px;margin-top:14px"><span class="d" style="font-size:56px">15.2%</span><span style="font-size:22px;font-weight:700">no tools</span></div>
+        <div style="display:flex;align-items:baseline;gap:14px"><span class="d" style="font-size:56px;color:#a4401a">84.8%</span><span style="font-size:22px;font-weight:700">ReAct with tools</span></div>
+        <div style="font-size:16px;color:#3d5752;margin-top:8px">Figures from the project README</div>
+      </div>
+    </div>`, 1280, 800),
 };
 
 const live = [
@@ -107,6 +127,13 @@ async function renderHtml(html, w, h, path) {
   console.log("wrote", path);
 }
 
+// Optional: `node scripts/make-images.mjs <slug>` renders only that tile.
+const only = process.argv[2];
+if (only) {
+  await renderHtml(tiles[only], 1280, 800, `${OUT}/${only}.png`);
+  await browser.close();
+  process.exit(0);
+}
 for (const [slug, html] of Object.entries(tiles)) {
   await renderHtml(html, 1280, 800, `${OUT}/${slug}.png`);
 }
