@@ -99,6 +99,29 @@ const tiles = {
         <div style="font-size:16px;color:#3d5752;margin-top:8px">Figures from the project README</div>
       </div>
     </div>`, 1280, 800),
+  dunning: shell(`
+    <div style="padding:70px 80px">
+      <div class="d" style="font-size:96px;line-height:1">Dunning</div>
+      <div style="font-size:30px;margin-top:16px;opacity:.9">A collections agent that waits for a human.</div>
+    </div>
+    <div style="position:absolute;left:80px;right:80px;bottom:70px;display:flex;gap:28px">
+      <div style="flex:1.2;background:${C.sand};color:${C.ink};border-radius:28px;padding:30px 34px;box-shadow:0 30px 60px -30px #000">
+        <div style="display:flex;justify-content:space-between;font-weight:700;font-size:20px;color:#a4401a"><span>PENDING APPROVAL</span><span>draft_email</span></div>
+        <div class="d" style="font-size:34px;margin-top:10px">Reply to payment claim</div>
+        <div style="font-size:21px;margin-top:6px;color:#3d5752">We have not yet located a payment for the invoice. Could you share the wire reference?</div>
+        <div style="display:flex;gap:14px;margin-top:20px">
+          <div style="flex:1;text-align:center;padding:12px;border-radius:999px;background:${C.mango};font-weight:800;font-size:21px">Approve</div>
+          <div style="flex:1;text-align:center;padding:12px;border-radius:999px;border:3px solid ${C.ink};font-weight:800;font-size:21px">Reject</div>
+        </div>
+        <div style="font-size:16px;color:#3d5752;margin-top:10px">Illustrative draft, synthetic data</div>
+      </div>
+      <div style="flex:1;background:#00000040;border:2px solid ${C.sand}30;border-radius:28px;padding:28px 34px">
+        <div style="font-weight:700;font-size:20px;opacity:.75">EVAL SUITE, 25 CASES</div>
+        <div style="display:flex;align-items:baseline;gap:14px;margin-top:14px"><span class="d" style="font-size:64px;color:${C.mango}">23/25</span><span style="font-size:22px;font-weight:700">cases passed</span></div>
+        <div style="font-size:22px;margin-top:10px;font-weight:600">0 guardrail violations</div>
+        <div style="font-size:16px;opacity:.7;margin-top:12px">Figures from the project README</div>
+      </div>
+    </div>`, 1280, 800),
 };
 
 const live = [

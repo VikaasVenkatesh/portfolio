@@ -34,6 +34,23 @@ export const projects: Project[] = [
     },
   },
   {
+    slug: "dunning",
+    title: "Dunning",
+    pitch:
+      "A Pydantic AI collections agent that works an accounts-receivable queue and waits for a human before any email goes out.",
+    bullets: [
+      "Typed read and write tools, plus guardrails in code: tone by days past due, no unverified payment claims, and promise dates within policy. Any email or large write pauses for a reviewer to approve, edit or reject, and the agent resumes from where it stopped.",
+      "Writes are retry-safe through idempotency keys backed by a UNIQUE constraint, and every model call, tool call and guardrail check is recorded in a replayable trace. All data is synthetic and no email is ever sent.",
+      "On a 25-case eval suite, Claude Sonnet 5.5 passed 23 of 25, with 100% action accuracy, 0 guardrail violations in final state, and escalation precision and recall of 1.00.",
+    ],
+    stack: ["Python", "Pydantic AI", "FastAPI", "SQLite", "Next.js", "Claude"],
+    github: "https://github.com/VikaasVenkatesh/dunning",
+    image: {
+      src: "/projects/dunning.png",
+      alt: "Dunning title tile showing a draft email awaiting approval and eval results of 23 of 25 cases passed",
+    },
+  },
+  {
     slug: "assaybench",
     title: "AssayBench",
     pitch:
