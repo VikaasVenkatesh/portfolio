@@ -34,6 +34,23 @@ export const projects: Project[] = [
     },
   },
   {
+    slug: "vllm-console",
+    title: "vLLM Console",
+    pitch:
+      "A control plane and dashboard that deploys a vLLM server, load tests it and shows how it performs.",
+    bullets: [
+      "Deploys vLLM as Docker containers or as ModelDeployment resources reconciled by model-operator on k3s, then scrapes each server's Prometheus metrics every 2 seconds for throughput, TTFT, inter-token latency and KV cache usage.",
+      "A streaming closed-loop load generator measures TTFT and inter-token latency on the client, and concurrency sweeps are compared side by side.",
+      "On Qwen2.5-0.5B-Instruct, a T4 GPU on Colab reached 2151.5 output tokens/s at concurrency 32, and the Apple M4 CPU run saturated at concurrency 8.",
+    ],
+    stack: ["Python", "FastAPI", "Next.js", "vLLM", "Kubernetes"],
+    github: "https://github.com/VikaasVenkatesh/vllm-console",
+    image: {
+      src: "/projects/vllm-console.png",
+      alt: "vLLM Console title tile listing scraped vLLM metric names next to output tokens per second at concurrency 1, 8 and 32",
+    },
+  },
+  {
     slug: "assaybench",
     title: "AssayBench",
     pitch:

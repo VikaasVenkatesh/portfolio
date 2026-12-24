@@ -99,6 +99,25 @@ const tiles = {
         <div style="font-size:16px;color:#3d5752;margin-top:8px">Figures from the project README</div>
       </div>
     </div>`, 1280, 800),
+  "vllm-console": shell(`
+    <div style="padding:70px 80px">
+      <div class="d" style="font-size:96px;line-height:1">vLLM Console</div>
+      <div style="font-size:30px;margin-top:16px;opacity:.9">Deploy a vLLM server, send it load, see how it performs.</div>
+    </div>
+    <div style="position:absolute;left:80px;right:80px;bottom:70px;display:flex;gap:28px">
+      <div class="m" style="flex:1;background:#00000040;border:2px solid ${C.sand}30;border-radius:28px;padding:28px 32px;font-size:21px;line-height:1.7">
+        <div style="opacity:.7">scrape /metrics every 2s</div>
+        <div>vllm:generation_tokens_total</div>
+        <div style="color:${C.mango}">vllm:time_to_first_token_seconds</div>
+        <div>vllm:num_requests_waiting</div>
+        <div style="color:${C.papaya}">vllm:kv_cache_usage_perc</div>
+      </div>
+      <div style="flex:1;background:${C.sand};color:${C.ink};border-radius:28px;padding:26px 34px;box-shadow:0 30px 60px -30px #000">
+        <div style="font-weight:700;font-size:20px;color:#3d5752">CONCURRENCY SWEEP, T4 GPU</div>
+        ${[["1", "164.5"], ["8", "1082.2"], ["32", "2151.5"]].map((r) => `<div style="display:flex;justify-content:space-between;align-items:baseline;padding:10px 0;border-bottom:2px solid #10302c11"><span style="font-size:24px;font-weight:700">c = ${r[0]}</span><span class="d" style="font-size:40px;color:#a4401a">${r[1]}</span></div>`).join("")}
+        <div style="font-size:16px;color:#3d5752;margin-top:8px">Output tokens per second, from the project README</div>
+      </div>
+    </div>`, 1280, 800),
 };
 
 const live = [
